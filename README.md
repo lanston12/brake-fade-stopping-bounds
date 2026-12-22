@@ -1,6 +1,6 @@
 # Six-axle stopping on heavy-truck descents
 
-**Online Resource 2** · Data and code for *Bounding Emergency Stopping Distance on Heavy-Truck Descents with Brake Fade and Axle-Specific Pressure Deficits*.
+**Online Resource 2** · Data and code.
 
 ## Getting started
 
